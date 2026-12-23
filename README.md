@@ -1,5 +1,7 @@
-# HUMUS Buku 1: Peluang
+# HUMUS
 
-Halaman baca novel karya Rahmat Firmansyah.
+Halaman baca novel HUMUS karya Rahmat Firmansyah: Buku 1 Peluang, Buku 2 Fungsi, Buku 3 Limit, Buku 4 Semesta.
+
+https://baharieductr5.github.io/humus/
 
 Hak cipta © 2026 Rahmat Firmansyah. Boleh dibaca dan dibagikan tautannya. Jangan disalin, diunggah ulang, atau dijual tanpa izin.
