@@ -1,6 +1,6 @@
 # HUMUS
 
-Halaman baca novel HUMUS karya Rahmat Firmansyah: Buku 1 Peluang, Buku 2 Fungsi, Buku 3 Limit, Buku 4 Semesta, dan kisah lepas Tak Tentu.
+Halaman baca novel HUMUS karya Rahmat Firmansyah: Buku 1 Peluang, Buku 2 Fungsi, Buku 3 Limit, Buku 4 Semesta, kisah lepas Tak Tentu, dan HUMUS: Nirgaris Buku 1 Telapak Kosong.
 
 https://baharieductr5.github.io/humus/
 
