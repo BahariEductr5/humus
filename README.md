@@ -4,4 +4,6 @@ Halaman baca novel HUMUS karya Rahmat Firmansyah: Buku 1 Peluang, Buku 2 Fungsi,
 
 https://baharieductr5.github.io/humus/
 
+Juga novel sepak bola Nomor 9: https://baharieductr5.github.io/humus/nomor-9/
+
 Hak cipta © 2026 Rahmat Firmansyah. Boleh dibaca dan dibagikan tautannya. Jangan disalin, diunggah ulang, atau dijual tanpa izin.
